@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SIT Nagpur News Portal</title>
+
+<style>
+
+  body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f2f2f2;
+  }
+
+  header {
+      background-color: #2c3e50;
+      color: white;
+      text-align: center;
+      padding: 15px;
+  }
+
+  /* Menu Bar (no nav tag used) */
+  .menu-bar {
+      background-color: #34495e;
+      padding: 12px;
+      text-align: center;
+  }
+
+  .menu-bar a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+  }
+
+  /* 3 Horizontal Boxes (no flex used) */
+  .wrapper {
+      width: 100%;
+      text-align: center;
+      margin-top: 25px;
+  }
+
+  .section-box {
+      display: inline-block;
+      width: 28%;
+      background: white;
+      margin: 15px;
+      padding: 15px;
+      vertical-align: top;
+      border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+      text-align: left;
+  }
+
+  .event-box {
+      background: black;
+      color: white;
+  }
+
+  .event-box a {
+      color: yellow;
+      text-decoration: none;
+      font-weight: bold;
+  }
+
+  .event-box a:hover {
+      text-decoration: underline;
+  }
+
+  /* OpenAI Logo */
+  .tech-img {
+      width: 140px;
+      display: block;
+      margin: 15px auto;
+  }
+
+  button {
+      background-color: #2c3e50;
+      color: white;
+      padding: 10px 18px;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+  }
+
+  button a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+  }
+
+  footer {
+      background-color: #2c3e50;
+      color: white;
+      text-align: center;
+      padding: 10px;
+      margin-top: 40px;
+  }
+
+</style>
+</head>
+<body>
+
+<header>
+  <h1>SIT Nagpur News Portal</h1>
+</header>
+
+<div class="menu-bar">
+  <a href="https://sitnagpur.edu.in/">SIT Website</a>
+  <a href="https://www.indiandefensenews.in/">Latest News</a>
+  <a href="https://sitnagpur.edu.in/contactus">Contact Us</a>
+</div>
+
+<!-- Horizontal Content -->
+<div class="wrapper">
+
+  <!-- TECH NEWS -->
+  <div class="section-box">
+      <h2 style="text-align:center;">Tech News</h2>
+      <p>Stay updated with AI, technology, and industry trends.</p>
+
+      <!-- OPEN AI LOGO + LINK -->
+      <a href="https://openai.com" target="_blank">
+          <img class="tech-img" 
+               src="https://upload.wikimedia.org/wikipedia/commons/4/4d/OpenAI_Logo.svg"
+               alt="OpenAI Logo">
+      </a>
+
+      <p style="text-align:center;">
+          <a href="https://openai.com" target="_blank" style="font-weight:bold;">
+              Visit OpenAI →
+          </a>
+      </p>
+  </div>
+
+  <!-- UPCOMING EVENTS -->
+  <div class="section-box event-box">
+      <h2 style="text-align:center;">Upcoming Events</h2>
+
+      <marquee behavior="scroll" direction="left" scrollamount="5">
+
+          <a href="https://sitnagpur.edu.in/first-year-program-overview" target="_blank">
+              Admissions Open 2025
+          </a>
+          &nbsp;&nbsp; | &nbsp;&nbsp;
+
+          <a href="https://sitnagpur.edu.in/industrial-visit" target="_blank">
+              Hackathon at SIT
+          </a>
+          &nbsp;&nbsp; | &nbsp;&nbsp;
+
+          <a href="https://set2025.ishinfosys.com/SET20Y25/Register/Index.aspx?utm_source=Website&utm_medium=SITNagpur&utm_campaign=button"
+             target="_blank">
+              Industrial Visit to Infosys
+          </a>
+
+      </marquee>
+  </div>
+
+  <!-- REGISTER NOW -->
+  <div class="section-box">
+      <h2 style="text-align:center;">Register Now</h2>
+      <p>Join our upcoming events and competitions.</p>
+
+      <button>
+          <a href="https://set2025.ishinfosys.com/SET20Y25/Register/Index.aspx"
+             target="_blank">
+              Register
+          </a>
+      </button>
+  </div>
+
+</div>
+
+<footer>
+  Contact: info@sitnagpur.ac.in | Phone: +91 12345 67890
+</footer>
+
+</body>
+</html>

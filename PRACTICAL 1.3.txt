@@ -1,0 +1,33 @@
+<!DOCKTYPE html>
+<html lang= "eng">
+ <head>
+  <title>TABLES IN HTML </title>
+ </head>
+ <body>
+  <table border=3 align=center width=40%>
+    <tr align=center>
+     <th> Name</th>
+     <th>Age</th>
+     <th>Section</th>
+     <th>Subject 1</th>
+     <th>Subject 2</th>
+    </tr>
+    
+    <tr align=center>
+     <td> Ashwin</td>
+     <td>14</td>
+     <td>C</td>
+     <td>Maths</td>
+     <td>History</td>
+   </tr>
+
+   <tr align=center>
+     <td> Divya</td>
+     <td>14</td>
+     <td>D</td>
+     <td>Physics</td>
+     <td>Chemistry</td>
+   </tr>
+  </table>
+ </body>
+</html>

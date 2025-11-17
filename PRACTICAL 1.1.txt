@@ -1,0 +1,29 @@
+<DOCKTYPE html>
+<html>
+ <head>
+  <meta charset="UTF-8"> 
+   <title>My First Web Page</title>
+ </head>
+ 
+<body>
+
+<h1>Welcome to my Web page</h1>
+<p>This is my First HTML program</p>
+
+<h2>About me</h2>
+<p>I am student of SIT Nagpur</p>
+
+<h3>My favourite Image</h3>
+<img src="https://wiralfeed.wordpress.com/wp-content/uploads/2015/12/indian-flag.png"alt="Indian Flag">
+
+<h3>My Links</h3>
+<a href="https://www.google.com/"target="_blank">VISIT DEVARSH WEBSITE</a>
+
+<h3> My to do List</h3>
+<ul>
+ <li>Learn HTML</li>
+ <li>Practice CSS</li>
+ <li>Build a Website </li>
+</ul>
+</body>
+</html>

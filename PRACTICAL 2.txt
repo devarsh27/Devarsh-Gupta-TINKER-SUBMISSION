@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SIT Registration Form</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: white;
+            margin: 0;
+            height: 100vh;
+        }
+
+        
+        .form-container {
+            background-color: white;
+            padding: 20px;
+            border: 2px solid black;
+            border-radius: 8px;
+            width: 300px;
+            box-shadow: 8px 4px 8px rgba(20, 125, 225, 0.9);
+
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+        }
+
+        h2 {
+            text-align: center;
+            margin-top: 0;
+        }
+
+        label {
+            font-weight: bold;
+            display: block;
+            margin-top: 10px;
+        }
+
+        input, select {
+            width: 100%;
+            padding: 8px;
+            margin-top: 5px;
+            border: 1px solid black;
+            border-radius: 4px;
+        }
+
+        input[type="submit"] {
+            background-color: black;
+            color: white;
+            border: none;
+            cursor: pointer;
+            margin-top: 15px;
+            font-weight: bold;
+        }
+
+        input[type="submit"]:hover {
+            background-color: darkblue;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="form-container">
+        <h2>SIT Nagpur Event Registration Form</h2>
+
+        <form>
+
+            <!-- Name -->
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name" required>
+
+            <!-- Email -->
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+
+            <!-- Event Dropdown -->
+            <label for="event">Select Event:</label>
+            <select id="event" name="event" required>
+                <option value="">--Choose an event--</option>
+                <option value="Hackathon">Hackathon</option>
+                <option value="Web Design">Web Design</option>
+                <option value="Machine Learning">Machine Learning</option>
+            </select>
+
+            <!-- Submit Button -->
+            <input type="submit" value="Register">
+
+        </form>
+    </div>
+
+</body>
+</html>
